@@ -12,5 +12,5 @@ public class oopsbannerapp2 {
     }
 }
 for(String line : lines) {
-    System.err.println(line);
+    System.out.println(line);
 }
